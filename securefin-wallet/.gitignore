@@ -1,0 +1,34 @@
+node_modules
+dist
+.env
+.vscode
+.DS_Store
+/.idea
+src/secrets.local.js
+# Node modules
+node_modules/
+*/node_modules/
+
+# Truffle build
+blockchain/build/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+.env.*
+
+# ML models (large files)
+ml-service/models/*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Ganache DB
+ganache-db/
